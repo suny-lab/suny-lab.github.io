@@ -61,11 +61,16 @@ BS, The University of Texas, Austin <br>
 </div>
 <br><br><br><br>
 
-### LAB Alumini
+## LAB Events
+
+Dec 2026 - Lab dinner at Kata Robata, Houston <br>
+![Lab gathering]({{ site.url }}{{ site.baseurl }}/images/team/lab_gathering_2026.jpg){: style="max-width: 60%; height: auto; margin-bottom: 20px" }
+
+## LAB Alumni
 
 <div style="line-height: 1.5">
 <strong>Qingying (Cathy) Jiang, M.S.</strong><br>
-MS, The University of Texas MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences <br>
+MS, MD Anderson Cancer Center UTHealth Houston Graduate School of Biomedical Sciences <br>
 Position in the lab: Research Assistant <br>
 Current Position: Business Analyst at Ministry of Health (Ontario)
 </div>

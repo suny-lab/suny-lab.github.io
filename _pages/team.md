@@ -13,8 +13,7 @@ author_profile: true
 
 <div style="line-height: 1.5">
 <strong>Yanjun Sun, Ph.D.</strong><br>
-Assistant Professor<br>
-Neurobiology and Anatomy<br>
+Assistant Professor of Neuroscience<br>
 CPRIT Scholar<br>
 Simons SCGB Fellow<br>
 yanjun.sun@uth.tmc.edu<br>

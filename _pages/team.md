@@ -63,7 +63,7 @@ BS, The University of Texas, Austin <br>
 ## LAB Events
 
 Dec 2026 - Lab dinner at Kata Robata, Houston <br>
-![Lab gathering]({{ site.url }}{{ site.baseurl }}/images/team/lab_gathering_2026.jpg){: style="max-width: 60%; height: auto; margin-bottom: 20px" }
+![Lab gathering]({{ site.url }}{{ site.baseurl }}/images/team/lab_gathering_2026.jpg){: style="max-width: 65%; height: auto; margin-bottom: 20px" }
 
 ## LAB Alumni
 
